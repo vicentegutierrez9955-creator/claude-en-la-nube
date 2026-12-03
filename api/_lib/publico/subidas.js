@@ -6,10 +6,14 @@
 //   GET                        → { sesion, listo, modo, archivos? } (archivos solo con sesión)
 //   POST (eventos de @vercel/blob/client) → permiso para subir un archivo
 //
+// Quién puede subir: quien entró al panel con la clave del equipo, o Claude con la clave de API del panel
+// (PANEL_API_TOKEN, en la cabecera x-panel-token), para subir los videos que edita y programarlos en Metricool.
+//
 // Credenciales del almacenamiento: SUBIDAS_READ_WRITE_TOKEN (clave fija) o, si no está, la identidad del proyecto
 // (OIDC) con SUBIDAS_STORE_ID, que aparece al conectar el almacenamiento al proyecto con el prefijo SUBIDAS.
 import { handleUpload, handleUploadPresigned } from '@vercel/blob/client';
 import { issueSignedToken, list } from '@vercel/blob';
+import { timingSafeEqual } from 'node:crypto';
 import { json, sesion } from '../panel.js';
 
 const CARPETA = 'subidas/';
@@ -29,6 +33,14 @@ function credenciales(request) {
   if (!t) throw new Error('Sin SUBIDAS_READ_WRITE_TOKEN ni identidad OIDC del proyecto');
   return { oidcToken: t, storeId: almacen() };
 }
+
+function claveDeApi(request) {
+  const real = process.env.PANEL_API_TOKEN || '';
+  const dada = request.headers.get('x-panel-token') || '';
+  const a = Buffer.from(real), b = Buffer.from(dada);
+  return real.length >= 16 && a.length === b.length && timingSafeEqual(a, b);
+}
+const quienSube = (request) => sesion(request) || (claveDeApi(request) ? { nombre: 'Claude' } : null);
 
 // Nombre del archivo: subidas/AAAA-MM-DD/<nombre-limpio>.<ext> (Blob le agrega un sufijo para no pisar otro).
 export function rutaValida(pathname) {
@@ -56,7 +68,7 @@ async function listo(request) {
 
 export default {
   async fetch(request) {
-    const quien = sesion(request);
+    const quien = quienSube(request);
     if (request.method === 'GET') {
       const ok = await listo(request);
       const base = { sesion: Boolean(quien), nombre: quien?.nombre || null, listo: ok, modo: modo() };
