@@ -43,3 +43,9 @@ Cuando el usuario diga "súbelo" con un video que editamos:
    descripción, lo sube a TikTok y lo marca como subido. Metricool solo si el usuario lo pide.
 
 Renderiza los videos con `-g 30` (un fotograma clave por segundo).
+
+## Panel de guiones
+
+Los guiones de TikTok están en el artefacto "Guiones STPyme" (https://claude.ai/artifact/WD4tWKhgKF7AUTsC1qSxYV), en la
+constante `GUIONES`. Agrega los nuevos siempre al final (el estado grabado/publicado se guarda por posición), con el
+siguiente `num`, su `seccion` y `creado` con la fecha del día (AAAA-MM-DD), que es lo que usa la vista "Por fecha".
