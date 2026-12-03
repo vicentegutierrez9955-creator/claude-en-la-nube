@@ -1,0 +1,69 @@
+[
+ {
+  "start": 0.0,
+  "end": 3.98,
+  "text": " Dos semanas trabajando en este software para sacar solo un segundo lugar.",
+  "words": [
+   {
+    "w": " Dos",
+    "s": 0.0,
+    "e": 1.04
+   },
+   {
+    "w": " semanas",
+    "s": 1.04,
+    "e": 1.34
+   },
+   {
+    "w": " trabajando",
+    "s": 1.34,
+    "e": 1.8
+   },
+   {
+    "w": " en",
+    "s": 1.8,
+    "e": 1.96
+   },
+   {
+    "w": " este",
+    "s": 1.96,
+    "e": 2.1
+   },
+   {
+    "w": " software",
+    "s": 2.1,
+    "e": 2.48
+   },
+   {
+    "w": " para",
+    "s": 2.48,
+    "e": 2.78
+   },
+   {
+    "w": " sacar",
+    "s": 2.78,
+    "e": 3.04
+   },
+   {
+    "w": " solo",
+    "s": 3.04,
+    "e": 3.3
+   },
+   {
+    "w": " un",
+    "s": 3.3,
+    "e": 3.44
+   },
+   {
+    "w": " segundo",
+    "s": 3.44,
+    "e": 3.68
+   },
+   {
+    "w": " lugar.",
+    "s": 3.68,
+    "e": 3.98
+   }
+  ]
+ }
+]
