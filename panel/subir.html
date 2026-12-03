@@ -94,7 +94,7 @@ const fecha = (f) => new Date(f).toLocaleString('es-CL', { dateStyle: 'medium', 
 function limpio(nombre) {
   const i = nombre.lastIndexOf('.');
   const ext = i > 0 ? nombre.slice(i + 1).toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 8) : '';
-  const base = (i > 0 ? nombre.slice(0, i) : nombre).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase()
+  const base = (i > 0 ? nombre.slice(0, i) : nombre).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
     .replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 80) || 'archivo';
   const dia = new Date().toLocaleDateString('sv-SE', { timeZone: 'America/Santiago' });
   return `subidas/${dia}/${base}${ext ? '.' + ext : ''}`;
@@ -104,9 +104,9 @@ function aviso(texto) {
   const a = $('copiado'); a.textContent = texto; a.hidden = false;
   clearTimeout(aviso.t); aviso.t = setTimeout(() => { a.hidden = true; }, 1800);
 }
-async function copiar(texto, msg = 'Link copiado') {
+async function copiar(texto, msg = 'Link copiado', preguntar = true) {
   try { await navigator.clipboard.writeText(texto); aviso(msg); }
-  catch { prompt('Copia el link:', texto); }
+  catch { if (preguntar) prompt('Copia el link:', texto); }
 }
 
 function filaListo(a) {
@@ -176,7 +176,7 @@ async function subirUno(archivo) {
     estado.archivos = [{ url: r.url, nombre: r.pathname.replace(/^subidas\//, ''), bytes: archivo.size, fecha: new Date().toISOString() }, ...(estado.archivos || [])];
     pintarListos();
     li.remove();
-    copiar(r.url, 'Listo: link copiado');
+    copiar(r.url, 'Listo: link copiado', false); // si el navegador no deja copiar solo, el link queda en la lista
   } catch (e) {
     est.className = 'detalle error';
     est.textContent = `No se pudo subir: ${e?.message || e}. Intenta de nuevo.`;
