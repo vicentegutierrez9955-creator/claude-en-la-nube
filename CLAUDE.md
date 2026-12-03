@@ -28,15 +28,18 @@ El sitio vive en el proyecto `plantillas` de Vercel (team `team_OAurKsI9bj0RtUt4
 proyecto `prj_M4iuHIAX69tyxDOAeeGuP0s3E8to`) y se publica con el conector de Vercel
 subiendo archivos, no desde Git.
 
-## Subir videos a TikTok (link público + Metricool)
+## Subir videos a TikTok (link público + Claude en Chrome)
 
+Metricool solo permite 20 videos al mes, así que los videos los sube Claude en Chrome desde el computador del usuario.
 Cuando el usuario diga "súbelo" con un video que editamos:
 
-1. Sube el archivo sin recomprimir con `node scripts/subir-video.mjs <video.mp4>` (necesita `npm ci`). Usa la página
-   stpyme.cl/api/publico/subidas con la clave de API del panel, que el proxy del entorno pone en la cabecera
-   `X-Panel-Token` (secreto de red para `stpyme.cl` en la configuración del entorno; nunca la escribas aquí).
+1. Sube el archivo sin recomprimir con `node scripts/subir-video.mjs <video.mp4>` (necesita `npm ci`). Usa
+   stpyme.cl/api/publico/subidas con la clave de API del panel en la cabecera `X-Panel-Token` (secreto de red para
+   `stpyme.cl` en la configuración del entorno, o la variable `PANEL_API_TOKEN`; nunca la escribas en el repositorio).
    Imprime el link público del video.
-2. Prográmalo en Metricool (solo TikTok) con ese link y su descripción.
-3. Anótalo en el artefacto "Videos para TikTok" (https://claude.ai/artifact/ARZFCor1TDAV7hg7pB2seW, colección `videos`).
+2. Agrégalo al artefacto "Videos para TikTok" (https://claude.ai/artifact/ARZFCor1TDAV7hg7pB2seW, colección `videos`)
+   con `orden`, `titulo`, `gancho`, `archivo`, `url`, `caption`, `duracion` y `estado: "por_subir"`.
+3. Una tarea programada de Claude en Chrome, en el computador del usuario, revisa el artefacto, sube a TikTok los que
+   están "por subir" y los marca como subidos. Metricool solo si el usuario lo pide.
 
 Renderiza los videos con `-g 30` (un fotograma clave por segundo).
