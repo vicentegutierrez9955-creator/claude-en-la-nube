@@ -94,7 +94,7 @@ const fecha = (f) => new Date(f).toLocaleString('es-CL', { dateStyle: 'medium', 
 function limpio(nombre) {
   const i = nombre.lastIndexOf('.');
   const ext = i > 0 ? nombre.slice(i + 1).toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 8) : '';
-  const base = (i > 0 ? nombre.slice(0, i) : nombre).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
+  const base = (i > 0 ? nombre.slice(0, i) : nombre).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase()
     .replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 80) || 'archivo';
   const dia = new Date().toLocaleDateString('sv-SE', { timeZone: 'America/Santiago' });
   return `subidas/${dia}/${base}${ext ? '.' + ext : ''}`;
