@@ -28,9 +28,9 @@ El sitio vive en el proyecto `plantillas` de Vercel (team `team_OAurKsI9bj0RtUt4
 proyecto `prj_M4iuHIAX69tyxDOAeeGuP0s3E8to`) y se publica con el conector de Vercel
 subiendo archivos, no desde Git.
 
-## Subir videos a TikTok (link público + Claude en Chrome)
+## Subir videos a TikTok (link público + artefacto)
 
-Metricool solo permite 20 videos al mes, así que los videos los sube Claude en Chrome desde el computador del usuario.
+Metricool solo permite 20 videos al mes, así que el usuario descarga los videos del artefacto y los sube él a TikTok.
 Cuando el usuario diga "súbelo" con un video que editamos:
 
 1. Sube el archivo sin recomprimir con `node scripts/subir-video.mjs <video.mp4>` (necesita `npm ci`). Usa
@@ -39,7 +39,7 @@ Cuando el usuario diga "súbelo" con un video que editamos:
    Imprime el link público del video.
 2. Agrégalo al artefacto "Videos para TikTok" (https://claude.ai/artifact/ARZFCor1TDAV7hg7pB2seW, colección `videos`)
    con `orden`, `titulo`, `gancho`, `archivo`, `url`, `caption`, `duracion` y `estado: "por_subir"`.
-3. Una tarea programada de Claude en Chrome, en el computador del usuario, revisa el artefacto, sube a TikTok los que
-   están "por subir" y los marca como subidos. Metricool solo si el usuario lo pide.
+3. El usuario lo descarga desde el artefacto (botón "Descargar video", que usa el link con `?download=1`), copia la
+   descripción, lo sube a TikTok y lo marca como subido. Metricool solo si el usuario lo pide.
 
 Renderiza los videos con `-g 30` (un fotograma clave por segundo).
