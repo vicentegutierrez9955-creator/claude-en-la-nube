@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Subir archivos · STPyme</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231f6feb'/%3E%3Cpath d='M16 23V10M10 15l6-6 6 6' stroke='white' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<style>
+  :root { --fondo:#f5f7fb; --tarjeta:#fff; --texto:#172033; --suave:#5b6578; --linea:#dde3ee; --azul:#1f6feb; --verde:#1a7f37; --rojo:#cf222e; }
+  @media (prefers-color-scheme: dark) { :root { --fondo:#0e1420; --tarjeta:#161e2d; --texto:#e8edf6; --suave:#9aa6ba; --linea:#2a3549; --azul:#4d8ff5; --verde:#3fb950; --rojo:#f85149; } }
+  * { box-sizing:border-box; }
+  [hidden] { display:none !important; }
+  body { margin:0; background:var(--fondo); color:var(--texto); font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:28px 16px 60px; }
+  h1 { font-size:1.6rem; margin:0 0 4px; }
+  .sub { color:var(--suave); margin:0 0 22px; }
+  .tarjeta { background:var(--tarjeta); border:1px solid var(--linea); border-radius:14px; padding:18px; margin-bottom:18px; }
+  label { display:block; font-weight:600; margin:10px 0 4px; }
+  input[type=text], input[type=password] { width:100%; padding:11px 12px; border:1px solid var(--linea); border-radius:10px; background:var(--fondo); color:var(--texto); font:inherit; }
+  button, .boton { appearance:none; border:0; border-radius:10px; background:var(--azul); color:#fff; font-family:inherit; font-weight:600; font-size:15px; line-height:1; padding:12px 16px; cursor:pointer; text-decoration:none; display:inline-block; }
+  button.sec { background:transparent; color:var(--azul); border:1px solid var(--linea); padding:8px 12px; font-size:14px; }
+  button:disabled { opacity:.55; cursor:default; }
+  .zona { border:2px dashed var(--linea); border-radius:14px; padding:34px 16px; text-align:center; cursor:pointer; transition:border-color .15s, background .15s; }
+  .zona.encima { border-color:var(--azul); background:color-mix(in srgb, var(--azul) 8%, transparent); }
+  .zona strong { display:block; font-size:1.1rem; margin-bottom:4px; }
+  .zona span { color:var(--suave); font-size:14px; }
+  .lista { list-style:none; margin:0; padding:0; }
+  .lista li { border-top:1px solid var(--linea); padding:12px 0; display:grid; grid-template-columns:1fr auto; gap:6px 12px; align-items:center; }
+  .lista li:first-child { border-top:0; }
+  .nombre { font-weight:600; overflow-wrap:anywhere; }
+  .detalle { color:var(--suave); font-size:13px; grid-column:1 / -1; overflow-wrap:anywhere; }
+  .detalle a { color:var(--azul); }
+  .barra { grid-column:1 / -1; height:8px; background:var(--linea); border-radius:99px; overflow:hidden; }
+  .barra i { display:block; height:100%; width:0; background:var(--azul); transition:width .2s; }
+  .ok { color:var(--verde); } .error { color:var(--rojo); }
+  .acciones { display:flex; gap:8px; flex-wrap:wrap; }
+  .aviso { padding:12px 14px; border-radius:10px; background:color-mix(in srgb, var(--rojo) 10%, transparent); color:var(--texto); margin-bottom:18px; }
+  .copiado { position:fixed; left:50%; bottom:24px; transform:translateX(-50%); background:var(--texto); color:var(--fondo); padding:10px 16px; border-radius:99px; font-size:14px; }
+  h2 { font-size:1.1rem; margin:0 0 8px; }
+  .vacio { color:var(--suave); margin:0; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Subir archivos</h1>
+  <p class="sub">Videos, fotos, audios o PDF a un link público, sin comprimir: el archivo queda igual al original. Sirve para Metricool, WhatsApp o las webs.</p>
+
+  <div id="cargando" class="tarjeta"><p class="vacio">Cargando…</p></div>
+
+  <form id="entrar" class="tarjeta" hidden>
+    <h2>Entra con la clave del equipo</h2>
+    <label for="nombre">Tu nombre</label>
+    <input id="nombre" type="text" autocomplete="name" required maxlength="40">
+    <label for="clave">Clave del panel</label>
+    <input id="clave" type="password" autocomplete="current-password" required>
+    <p id="errorEntrar" class="error" hidden></p>
+    <p style="margin:14px 0 0"><button type="submit">Entrar</button></p>
+  </form>
+
+  <div id="noListo" class="aviso" hidden>El almacenamiento de subidas todavía no está conectado al proyecto en Vercel, así que por ahora no se puede subir.</div>
+
+  <section id="subir" hidden>
+    <div class="tarjeta">
+      <div id="zona" class="zona" tabindex="0" role="button" aria-label="Elegir archivos">
+        <strong>Toca para elegir archivos o arrástralos aquí</strong>
+        <span>Hasta 5 GB por archivo · se suben en partes, sin perder calidad</span>
+      </div>
+      <input id="archivo" type="file" multiple accept="video/*,image/*,audio/*,application/pdf,application/zip" hidden>
+      <ul id="enCurso" class="lista" style="margin-top:12px"></ul>
+    </div>
+
+    <div class="tarjeta">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px">
+        <h2 style="margin:0">Links listos</h2>
+        <button id="copiarTodos" class="sec" type="button" hidden>Copiar todos</button>
+      </div>
+      <ul id="listos" class="lista"></ul>
+      <p id="sinArchivos" class="vacio" hidden>Todavía no hay archivos subidos.</p>
+    </div>
+  </section>
+</main>
+<div id="copiado" class="copiado" hidden>Link copiado</div>
+
+<script type="module">
+const API = '/api/publico/subidas';
+const $ = (id) => document.getElementById(id);
+let estado = null;
+let blob = null; // @vercel/blob/client, se carga solo cuando hay que subir
+let pendientes = 0;
+
+const peso = (b) => b >= 1e9 ? (b / 1e9).toFixed(2) + ' GB' : b >= 1e6 ? (b / 1e6).toFixed(1) + ' MB' : Math.max(1, Math.round(b / 1e3)) + ' KB';
+const fecha = (f) => new Date(f).toLocaleString('es-CL', { dateStyle: 'medium', timeStyle: 'short' });
+function limpio(nombre) {
+  const i = nombre.lastIndexOf('.');
+  const ext = i > 0 ? nombre.slice(i + 1).toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 8) : '';
+  const base = (i > 0 ? nombre.slice(0, i) : nombre).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 80) || 'archivo';
+  const dia = new Date().toLocaleDateString('sv-SE', { timeZone: 'America/Santiago' });
+  return `subidas/${dia}/${base}${ext ? '.' + ext : ''}`;
+}
+
+function aviso(texto) {
+  const a = $('copiado'); a.textContent = texto; a.hidden = false;
+  clearTimeout(aviso.t); aviso.t = setTimeout(() => { a.hidden = true; }, 1800);
+}
+async function copiar(texto, msg = 'Link copiado') {
+  try { await navigator.clipboard.writeText(texto); aviso(msg); }
+  catch { prompt('Copia el link:', texto); }
+}
+
+function filaListo(a) {
+  const li = document.createElement('li');
+  const n = document.createElement('div'); n.className = 'nombre'; n.textContent = a.nombre.replace(/^\d{4}-\d{2}-\d{2}\//, '');
+  const acc = document.createElement('div'); acc.className = 'acciones';
+  const b = document.createElement('button'); b.className = 'sec'; b.type = 'button'; b.textContent = 'Copiar link';
+  b.onclick = () => copiar(a.url);
+  acc.append(b);
+  const d = document.createElement('div'); d.className = 'detalle';
+  const link = document.createElement('a'); link.href = a.url; link.target = '_blank'; link.rel = 'noopener'; link.textContent = a.url;
+  d.append(`${peso(a.bytes)} · ${fecha(a.fecha)} · `, link);
+  li.append(n, acc, d);
+  return li;
+}
+function pintarListos() {
+  const lista = $('listos'); lista.replaceChildren();
+  const archivos = estado?.archivos || [];
+  archivos.forEach((a) => lista.append(filaListo(a)));
+  $('sinArchivos').hidden = archivos.length > 0;
+  $('copiarTodos').hidden = archivos.length < 2;
+}
+
+async function cargar() {
+  try {
+    const r = await fetch(API, { credentials: 'same-origin', cache: 'no-store' });
+    estado = await r.json();
+  } catch { estado = { sesion: false, listo: false }; }
+  $('cargando').hidden = true;
+  $('entrar').hidden = estado.sesion;
+  $('noListo').hidden = !estado.sesion || estado.listo;
+  $('subir').hidden = !estado.sesion || !estado.listo;
+  if (estado.sesion && estado.listo) pintarListos();
+}
+
+$('entrar').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const err = $('errorEntrar'); err.hidden = true;
+  const r = await fetch('/api/panel/login', {
+    method: 'POST', credentials: 'same-origin', headers: { 'content-type': 'application/json' },
+    body: JSON.stringify({ nombre: $('nombre').value, clave: $('clave').value }),
+  });
+  if (r.ok) { $('clave').value = ''; return cargar(); }
+  const d = await r.json().catch(() => ({}));
+  err.textContent = d.error || 'No se pudo entrar'; err.hidden = false;
+});
+
+async function subirUno(archivo) {
+  const li = document.createElement('li');
+  const n = document.createElement('div'); n.className = 'nombre'; n.textContent = archivo.name;
+  const est = document.createElement('div'); est.className = 'detalle'; est.textContent = `${peso(archivo.size)} · preparando…`;
+  const barra = document.createElement('div'); barra.className = 'barra'; const i = document.createElement('i'); barra.append(i);
+  li.append(n, document.createElement('div'), barra, est);
+  $('enCurso').prepend(li);
+  pendientes++;
+  try {
+    blob ??= await import('https://cdn.jsdelivr.net/npm/@vercel/blob@2.8.0/client/+esm');
+    const subir = estado.modo === 'token' ? blob.upload : blob.uploadPresigned;
+    const r = await subir(limpio(archivo.name), archivo, {
+      access: 'public',
+      handleUploadUrl: API,
+      multipart: archivo.size > 8 * 1024 * 1024,
+      contentType: archivo.type || undefined,
+      onUploadProgress: (p) => { i.style.width = p.percentage + '%'; est.textContent = `${peso(archivo.size)} · ${Math.floor(p.percentage)}%`; },
+    });
+    i.style.width = '100%';
+    estado.archivos = [{ url: r.url, nombre: r.pathname.replace(/^subidas\//, ''), bytes: archivo.size, fecha: new Date().toISOString() }, ...(estado.archivos || [])];
+    pintarListos();
+    li.remove();
+    copiar(r.url, 'Listo: link copiado');
+  } catch (e) {
+    est.className = 'detalle error';
+    est.textContent = `No se pudo subir: ${e?.message || e}. Intenta de nuevo.`;
+  } finally {
+    pendientes--;
+  }
+}
+async function subirVarios(lista) {
+  for (const a of lista) await subirUno(a); // de a uno, para no ahogar el internet del celular
+}
+
+const zona = $('zona');
+zona.onclick = () => $('archivo').click();
+zona.onkeydown = (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); $('archivo').click(); } };
+$('archivo').onchange = (e) => { subirVarios([...e.target.files]); e.target.value = ''; };
+['dragenter', 'dragover'].forEach((t) => zona.addEventListener(t, (e) => { e.preventDefault(); zona.classList.add('encima'); }));
+['dragleave', 'drop'].forEach((t) => zona.addEventListener(t, (e) => { e.preventDefault(); zona.classList.remove('encima'); }));
+zona.addEventListener('drop', (e) => subirVarios([...e.dataTransfer.files]));
+$('copiarTodos').onclick = () => copiar((estado.archivos || []).map((a) => a.url).join('\n'), 'Links copiados');
+window.addEventListener('beforeunload', (e) => { if (pendientes > 0) e.preventDefault(); });
+
+cargar();
+</script>
+</body>
+</html>
