@@ -5,7 +5,7 @@ import { readFile } from 'node:fs/promises';
 import { basename } from 'node:path';
 const { uploadPresigned, upload } = await import('@vercel/blob/client');
 const API = 'https://stpyme.cl/api/publico/subidas';
-const headers = { 'x-panel-token': 'clave-la-pone-el-proxy' };
+const headers = { 'x-panel-token': process.env.PANEL_API_TOKEN || 'clave-la-pone-el-proxy' }; // o la variable PANEL_API_TOKEN
 const estado = await (await fetch(API, { headers })).json();
 if (!estado.sesion) { console.error('stpyme.cl no reconoció la clave de API del panel'); process.exit(2); }
 if (!estado.listo) { console.error('el almacenamiento de subidas no está conectado al proyecto en Vercel'); process.exit(3); }
