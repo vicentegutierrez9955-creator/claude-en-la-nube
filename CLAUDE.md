@@ -1,5 +1,7 @@
 # Notas para Claude
 
+**Responde siempre en español**, en todo lo que le escribas al usuario.
+
 ## Anotar cada trabajo en el panel de clientes
 
 El equipo lleva sus clientes en el panel https://plantillas-omega.vercel.app/panel.
