@@ -25,3 +25,16 @@ es público).
 El sitio vive en el proyecto `plantillas` de Vercel (team `team_OAurKsI9bj0RtUt4Sq6im9Ik`,
 proyecto `prj_M4iuHIAX69tyxDOAeeGuP0s3E8to`) y se publica con el conector de Vercel
 subiendo archivos, no desde Git.
+
+## Subir videos a TikTok (link público + Metricool)
+
+Cuando el usuario diga "súbelo" con un video que editamos:
+
+1. Sube el archivo sin recomprimir con `node scripts/subir-video.mjs <video.mp4>` (necesita `npm ci`). Usa la página
+   stpyme.cl/api/publico/subidas con la clave de API del panel, que el proxy del entorno pone en la cabecera
+   `X-Panel-Token` (secreto de red para `stpyme.cl` en la configuración del entorno; nunca la escribas aquí).
+   Imprime el link público del video.
+2. Prográmalo en Metricool (solo TikTok) con ese link y su descripción.
+3. Anótalo en el artefacto "Videos para TikTok" (https://claude.ai/artifact/ARZFCor1TDAV7hg7pB2seW, colección `videos`).
+
+Renderiza los videos con `-g 30` (un fotograma clave por segundo).
