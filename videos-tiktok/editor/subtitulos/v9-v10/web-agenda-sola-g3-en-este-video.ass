@@ -1,0 +1,450 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Poppins ExtraBold,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,0,0,0,0,100,100,0,0,1,7,3,2,70,70,540,1
+Style: Titulo,Poppins Black,112,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,0,0,0,0,100,100,0,0,1,8,3,8,60,60,210,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.12,Sub,,0,0,0,,{\c&H003BF3C5}En{\c&H00FFFFFF} este video
+Dialogue: 0,0:00:00.12,0:00:00.26,Sub,,0,0,0,,En {\c&H003BF3C5}este{\c&H00FFFFFF} video
+Dialogue: 0,0:00:00.26,0:00:00.54,Sub,,0,0,0,,En este {\c&H003BF3C5}video{\c&H00FFFFFF}
+Dialogue: 0,0:00:00.54,0:00:00.72,Sub,,0,0,0,,{\c&H003BF3C5}te{\c&H00FFFFFF} voy a
+Dialogue: 0,0:00:00.72,0:00:00.82,Sub,,0,0,0,,te {\c&H003BF3C5}voy{\c&H00FFFFFF} a
+Dialogue: 0,0:00:00.82,0:00:00.92,Sub,,0,0,0,,te voy {\c&H003BF3C5}a{\c&H00FFFFFF}
+Dialogue: 0,0:00:00.92,0:00:01.18,Sub,,0,0,0,,{\c&H003BF3C5}enseñar{\c&H00FFFFFF} a crear
+Dialogue: 0,0:00:01.18,0:00:01.24,Sub,,0,0,0,,enseñar {\c&H003BF3C5}a{\c&H00FFFFFF} crear
+Dialogue: 0,0:00:01.24,0:00:01.46,Sub,,0,0,0,,enseñar a {\c&H003BF3C5}crear{\c&H00FFFFFF}
+Dialogue: 0,0:00:01.46,0:00:01.90,Sub,,0,0,0,,{\c&H003BF3C5}una{\c&H00FFFFFF} página web
+Dialogue: 0,0:00:01.90,0:00:02.28,Sub,,0,0,0,,una {\c&H003BF3C5}página{\c&H00FFFFFF} web
+Dialogue: 0,0:00:02.28,0:00:02.54,Sub,,0,0,0,,una página {\c&H003BF3C5}web{\c&H00FFFFFF}
+Dialogue: 0,0:00:02.54,0:00:03.20,Sub,,0,0,0,,{\c&H003BF3C5}donde{\c&H00FFFFFF} tus
+Dialogue: 0,0:00:03.20,0:00:03.36,Sub,,0,0,0,,donde {\c&H003BF3C5}tus{\c&H00FFFFFF}
+Dialogue: 0,0:00:03.36,0:00:03.72,Sub,,0,0,0,,{\c&H003BF3C5}clientes{\c&H00FFFFFF} pueden
+Dialogue: 0,0:00:03.72,0:00:03.98,Sub,,0,0,0,,clientes {\c&H003BF3C5}pueden{\c&H00FFFFFF}
+Dialogue: 0,0:00:03.98,0:00:04.32,Sub,,0,0,0,,{\c&H003BF3C5}agendar{\c&H00FFFFFF} solos y
+Dialogue: 0,0:00:04.32,0:00:04.74,Sub,,0,0,0,,agendar {\c&H003BF3C5}solos{\c&H00FFFFFF} y
+Dialogue: 0,0:00:04.74,0:00:04.92,Sub,,0,0,0,,agendar solos {\c&H003BF3C5}y{\c&H00FFFFFF}
+Dialogue: 0,0:00:04.92,0:00:05.14,Sub,,0,0,0,,{\c&H003BF3C5}además{\c&H00FFFFFF} de eso
+Dialogue: 0,0:00:05.14,0:00:05.28,Sub,,0,0,0,,además {\c&H003BF3C5}de{\c&H00FFFFFF} eso
+Dialogue: 0,0:00:05.28,0:00:05.46,Sub,,0,0,0,,además de {\c&H003BF3C5}eso{\c&H00FFFFFF}
+Dialogue: 0,0:00:05.46,0:00:05.62,Sub,,0,0,0,,{\c&H003BF3C5}va{\c&H00FFFFFF} a estar
+Dialogue: 0,0:00:05.62,0:00:05.68,Sub,,0,0,0,,va {\c&H003BF3C5}a{\c&H00FFFFFF} estar
+Dialogue: 0,0:00:05.68,0:00:05.80,Sub,,0,0,0,,va a {\c&H003BF3C5}estar{\c&H00FFFFFF}
+Dialogue: 0,0:00:05.80,0:00:06.16,Sub,,0,0,0,,{\c&H003BF3C5}conectada{\c&H00FFFFFF} a un
+Dialogue: 0,0:00:06.16,0:00:06.28,Sub,,0,0,0,,conectada {\c&H003BF3C5}a{\c&H00FFFFFF} un
+Dialogue: 0,0:00:06.28,0:00:06.38,Sub,,0,0,0,,conectada a {\c&H003BF3C5}un{\c&H00FFFFFF}
+Dialogue: 0,0:00:06.38,0:00:06.64,Sub,,0,0,0,,{\c&H003BF3C5}panel{\c&H00FFFFFF} donde tú
+Dialogue: 0,0:00:06.64,0:00:07.26,Sub,,0,0,0,,panel {\c&H003BF3C5}donde{\c&H00FFFFFF} tú
+Dialogue: 0,0:00:07.26,0:00:07.38,Sub,,0,0,0,,panel donde {\c&H003BF3C5}tú{\c&H00FFFFFF}
+Dialogue: 0,0:00:07.38,0:00:07.60,Sub,,0,0,0,,{\c&H003BF3C5}puedes{\c&H00FFFFFF}
+Dialogue: 0,0:00:07.60,0:00:08.12,Sub,,0,0,0,,{\c&H003BF3C5}gestionarlo{\c&H00FFFFFF} y
+Dialogue: 0,0:00:08.12,0:00:08.24,Sub,,0,0,0,,gestionarlo {\c&H003BF3C5}y{\c&H00FFFFFF}
+Dialogue: 0,0:00:08.24,0:00:08.36,Sub,,0,0,0,,{\c&H003BF3C5}ver{\c&H00FFFFFF} las horas
+Dialogue: 0,0:00:08.36,0:00:08.48,Sub,,0,0,0,,ver {\c&H003BF3C5}las{\c&H00FFFFFF} horas
+Dialogue: 0,0:00:08.48,0:00:08.66,Sub,,0,0,0,,ver las {\c&H003BF3C5}horas{\c&H00FFFFFF}
+Dialogue: 0,0:00:08.66,0:00:08.80,Sub,,0,0,0,,{\c&H003BF3C5}que{\c&H00FFFFFF} tienes
+Dialogue: 0,0:00:08.80,0:00:09.52,Sub,,0,0,0,,que {\c&H003BF3C5}tienes{\c&H00FFFFFF}
+Dialogue: 0,0:00:09.68,0:00:09.82,Sub,,0,0,0,,{\c&H003BF3C5}El{\c&H00FFFFFF} primer paso
+Dialogue: 0,0:00:09.82,0:00:10.02,Sub,,0,0,0,,El {\c&H003BF3C5}primer{\c&H00FFFFFF} paso
+Dialogue: 0,0:00:10.02,0:00:10.32,Sub,,0,0,0,,El primer {\c&H003BF3C5}paso{\c&H00FFFFFF}
+Dialogue: 0,0:00:10.32,0:00:10.46,Sub,,0,0,0,,{\c&H003BF3C5}es{\c&H00FFFFFF} pedirle a
+Dialogue: 0,0:00:10.46,0:00:10.76,Sub,,0,0,0,,es {\c&H003BF3C5}pedirle{\c&H00FFFFFF} a
+Dialogue: 0,0:00:10.76,0:00:10.86,Sub,,0,0,0,,es pedirle {\c&H003BF3C5}a{\c&H00FFFFFF}
+Dialogue: 0,0:00:10.86,0:00:10.88,Sub,,0,0,0,,{\c&H003BF3C5}la{\c&H00FFFFFF} IA de
+Dialogue: 0,0:00:10.88,0:00:11.02,Sub,,0,0,0,,la {\c&H003BF3C5}IA{\c&H00FFFFFF} de
+Dialogue: 0,0:00:11.02,0:00:11.14,Sub,,0,0,0,,la IA {\c&H003BF3C5}de{\c&H00FFFFFF}
+Dialogue: 0,0:00:11.14,0:00:11.24,Sub,,0,0,0,,{\c&H003BF3C5}tu{\c&H00FFFFFF} preferencia
+Dialogue: 0,0:00:11.24,0:00:11.84,Sub,,0,0,0,,tu {\c&H003BF3C5}preferencia{\c&H00FFFFFF}
+Dialogue: 0,0:00:11.84,0:00:12.30,Sub,,0,0,0,,{\c&H003BF3C5}que{\c&H00FFFFFF} te cree
+Dialogue: 0,0:00:12.30,0:00:12.40,Sub,,0,0,0,,que {\c&H003BF3C5}te{\c&H00FFFFFF} cree
+Dialogue: 0,0:00:12.40,0:00:12.54,Sub,,0,0,0,,que te {\c&H003BF3C5}cree{\c&H00FFFFFF}
+Dialogue: 0,0:00:12.54,0:00:12.70,Sub,,0,0,0,,{\c&H003BF3C5}tu{\c&H00FFFFFF} página web
+Dialogue: 0,0:00:12.70,0:00:13.00,Sub,,0,0,0,,tu {\c&H003BF3C5}página{\c&H00FFFFFF} web
+Dialogue: 0,0:00:13.00,0:00:13.54,Sub,,0,0,0,,tu página {\c&H003BF3C5}web{\c&H00FFFFFF}
+Dialogue: 0,0:00:13.54,0:00:14.60,Sub,,0,0,0,,{\c&H003BF3C5}tomando{\c&H00FFFFFF} en
+Dialogue: 0,0:00:14.60,0:00:14.76,Sub,,0,0,0,,tomando {\c&H003BF3C5}en{\c&H00FFFFFF}
+Dialogue: 0,0:00:14.76,0:00:15.04,Sub,,0,0,0,,{\c&H003BF3C5}cuenta{\c&H00FFFFFF} tus
+Dialogue: 0,0:00:15.04,0:00:15.48,Sub,,0,0,0,,cuenta {\c&H003BF3C5}tus{\c&H00FFFFFF}
+Dialogue: 0,0:00:15.48,0:00:16.22,Sub,,0,0,0,,{\c&H003BF3C5}precios{\c&H00FFFFFF}
+Dialogue: 0,0:00:16.22,0:00:16.90,Sub,,0,0,0,,{\c&H003BF3C5}horarios{\c&H00FFFFFF} y
+Dialogue: 0,0:00:16.90,0:00:17.80,Sub,,0,0,0,,horarios {\c&H003BF3C5}y{\c&H00FFFFFF}
+Dialogue: 0,0:00:17.80,0:00:18.04,Sub,,0,0,0,,{\c&H003BF3C5}cuáles{\c&H00FFFFFF} son tus
+Dialogue: 0,0:00:18.04,0:00:18.16,Sub,,0,0,0,,cuáles {\c&H003BF3C5}son{\c&H00FFFFFF} tus
+Dialogue: 0,0:00:18.16,0:00:18.32,Sub,,0,0,0,,cuáles son {\c&H003BF3C5}tus{\c&H00FFFFFF}
+Dialogue: 0,0:00:18.32,0:00:18.84,Sub,,0,0,0,,{\c&H003BF3C5}servicios{\c&H00FFFFFF} en
+Dialogue: 0,0:00:18.84,0:00:19.20,Sub,,0,0,0,,servicios {\c&H003BF3C5}en{\c&H00FFFFFF}
+Dialogue: 0,0:00:19.20,0:00:19.78,Sub,,0,0,0,,{\c&H003BF3C5}general{\c&H00FFFFFF}
+Dialogue: 0,0:00:19.78,0:00:20.10,Sub,,0,0,0,,{\c&H003BF3C5}Y{\c&H00FFFFFF} si le
+Dialogue: 0,0:00:20.10,0:00:20.18,Sub,,0,0,0,,Y {\c&H003BF3C5}si{\c&H00FFFFFF} le
+Dialogue: 0,0:00:20.18,0:00:20.28,Sub,,0,0,0,,Y si {\c&H003BF3C5}le{\c&H00FFFFFF}
+Dialogue: 0,0:00:20.28,0:00:20.48,Sub,,0,0,0,,{\c&H003BF3C5}quieres{\c&H00FFFFFF} agregar
+Dialogue: 0,0:00:20.48,0:00:20.74,Sub,,0,0,0,,quieres {\c&H003BF3C5}agregar{\c&H00FFFFFF}
+Dialogue: 0,0:00:20.74,0:00:20.90,Sub,,0,0,0,,{\c&H003BF3C5}algo{\c&H00FFFFFF} más
+Dialogue: 0,0:00:20.90,0:00:21.76,Sub,,0,0,0,,algo {\c&H003BF3C5}más{\c&H00FFFFFF}
+Dialogue: 0,0:00:21.96,0:00:22.16,Sub,,0,0,0,,{\c&H003BF3C5}queda{\c&H00FFFFFF} a tu
+Dialogue: 0,0:00:22.16,0:00:22.34,Sub,,0,0,0,,queda {\c&H003BF3C5}a{\c&H00FFFFFF} tu
+Dialogue: 0,0:00:22.34,0:00:22.58,Sub,,0,0,0,,queda a {\c&H003BF3C5}tu{\c&H00FFFFFF}
+Dialogue: 0,0:00:22.58,0:00:24.06,Sub,,0,0,0,,{\c&H003BF3C5}criterio{\c&H00FFFFFF}
+Dialogue: 0,0:00:24.18,0:00:24.74,Sub,,0,0,0,,{\c&H003BF3C5}Aquí{\c&H00FFFFFF}
+Dialogue: 0,0:00:24.74,0:00:24.76,Sub,,0,0,0,,{\c&H003BF3C5}como{\c&H00FFFFFF} pueden ver
+Dialogue: 0,0:00:24.76,0:00:25.02,Sub,,0,0,0,,como {\c&H003BF3C5}pueden{\c&H00FFFFFF} ver
+Dialogue: 0,0:00:25.02,0:00:25.50,Sub,,0,0,0,,como pueden {\c&H003BF3C5}ver{\c&H00FFFFFF}
+Dialogue: 0,0:00:25.50,0:00:25.56,Sub,,0,0,0,,{\c&H003BF3C5}le{\c&H00FFFFFF} estuve
+Dialogue: 0,0:00:25.56,0:00:25.80,Sub,,0,0,0,,le {\c&H003BF3C5}estuve{\c&H00FFFFFF}
+Dialogue: 0,0:00:25.80,0:00:26.12,Sub,,0,0,0,,{\c&H003BF3C5}pidiendo{\c&H00FFFFFF} a
+Dialogue: 0,0:00:26.12,0:00:26.22,Sub,,0,0,0,,pidiendo {\c&H003BF3C5}a{\c&H00FFFFFF}
+Dialogue: 0,0:00:26.22,0:00:26.42,Sub,,0,0,0,,{\c&H003BF3C5}Claude{\c&H00FFFFFF} que me
+Dialogue: 0,0:00:26.42,0:00:26.54,Sub,,0,0,0,,Claude {\c&H003BF3C5}que{\c&H00FFFFFF} me
+Dialogue: 0,0:00:26.54,0:00:26.64,Sub,,0,0,0,,Claude que {\c&H003BF3C5}me{\c&H00FFFFFF}
+Dialogue: 0,0:00:26.64,0:00:27.16,Sub,,0,0,0,,{\c&H003BF3C5}creara{\c&H00FFFFFF} la web
+Dialogue: 0,0:00:27.16,0:00:29.06,Sub,,0,0,0,,creara {\c&H003BF3C5}la{\c&H00FFFFFF} web
+Dialogue: 0,0:00:29.06,0:00:29.30,Sub,,0,0,0,,creara la {\c&H003BF3C5}web{\c&H00FFFFFF}
+Dialogue: 0,0:00:29.30,0:00:30.08,Sub,,0,0,0,,{\c&H003BF3C5}conectada{\c&H00FFFFFF} al
+Dialogue: 0,0:00:30.08,0:00:30.22,Sub,,0,0,0,,conectada {\c&H003BF3C5}al{\c&H00FFFFFF}
+Dialogue: 0,0:00:30.22,0:00:30.52,Sub,,0,0,0,,{\c&H003BF3C5}panel{\c&H00FFFFFF} para el
+Dialogue: 0,0:00:30.52,0:00:31.96,Sub,,0,0,0,,panel {\c&H003BF3C5}para{\c&H00FFFFFF} el
+Dialogue: 0,0:00:31.96,0:00:32.70,Sub,,0,0,0,,panel para {\c&H003BF3C5}el{\c&H00FFFFFF}
+Dialogue: 0,0:00:32.70,0:00:33.12,Sub,,0,0,0,,{\c&H003BF3C5}video{\c&H00FFFFFF}
+Dialogue: 0,0:00:33.12,0:00:33.88,Sub,,0,0,0,,{\c&H003BF3C5}obviamente{\c&H00FFFFFF}
+Dialogue: 0,0:00:33.88,0:00:34.50,Sub,,0,0,0,,{\c&H003BF3C5}y{\c&H00FFFFFF} que fuera
+Dialogue: 0,0:00:34.50,0:00:34.70,Sub,,0,0,0,,y {\c&H003BF3C5}que{\c&H00FFFFFF} fuera
+Dialogue: 0,0:00:34.70,0:00:35.12,Sub,,0,0,0,,y que {\c&H003BF3C5}fuera{\c&H00FFFFFF}
+Dialogue: 0,0:00:35.12,0:00:35.24,Sub,,0,0,0,,{\c&H003BF3C5}a{\c&H00FFFFFF} funcionar
+Dialogue: 0,0:00:35.24,0:00:35.60,Sub,,0,0,0,,a {\c&H003BF3C5}funcionar{\c&H00FFFFFF}
+Dialogue: 0,0:00:35.60,0:00:36.42,Sub,,0,0,0,,{\c&H003BF3C5}obviamente{\c&H00FFFFFF}
+Dialogue: 0,0:00:37.13,0:00:37.33,Sub,,0,0,0,,{\c&H003BF3C5}Después{\c&H00FFFFFF} de eso
+Dialogue: 0,0:00:37.33,0:00:37.41,Sub,,0,0,0,,Después {\c&H003BF3C5}de{\c&H00FFFFFF} eso
+Dialogue: 0,0:00:37.41,0:00:37.61,Sub,,0,0,0,,Después de {\c&H003BF3C5}eso{\c&H00FFFFFF}
+Dialogue: 0,0:00:37.61,0:00:37.73,Sub,,0,0,0,,{\c&H003BF3C5}se{\c&H00FFFFFF} vienen a
+Dialogue: 0,0:00:37.73,0:00:37.95,Sub,,0,0,0,,se {\c&H003BF3C5}vienen{\c&H00FFFFFF} a
+Dialogue: 0,0:00:37.95,0:00:38.13,Sub,,0,0,0,,se vienen {\c&H003BF3C5}a{\c&H00FFFFFF}
+Dialogue: 0,0:00:38.13,0:00:38.59,Sub,,0,0,0,,{\c&H003BF3C5}Vercel{\c&H00FFFFFF} y se
+Dialogue: 0,0:00:38.59,0:00:38.71,Sub,,0,0,0,,Vercel {\c&H003BF3C5}y{\c&H00FFFFFF} se
+Dialogue: 0,0:00:38.71,0:00:38.81,Sub,,0,0,0,,Vercel y {\c&H003BF3C5}se{\c&H00FFFFFF}
+Dialogue: 0,0:00:38.81,0:00:38.93,Sub,,0,0,0,,{\c&H003BF3C5}van{\c&H00FFFFFF} a crear
+Dialogue: 0,0:00:38.93,0:00:38.99,Sub,,0,0,0,,van {\c&H003BF3C5}a{\c&H00FFFFFF} crear
+Dialogue: 0,0:00:38.99,0:00:39.15,Sub,,0,0,0,,van a {\c&H003BF3C5}crear{\c&H00FFFFFF}
+Dialogue: 0,0:00:39.15,0:00:39.29,Sub,,0,0,0,,{\c&H003BF3C5}una{\c&H00FFFFFF} cuenta
+Dialogue: 0,0:00:39.29,0:00:39.67,Sub,,0,0,0,,una {\c&H003BF3C5}cuenta{\c&H00FFFFFF}
+Dialogue: 0,0:00:39.67,0:00:40.49,Sub,,0,0,0,,{\c&H003BF3C5}gratis{\c&H00FFFFFF}
+Dialogue: 0,0:00:40.49,0:00:40.89,Sub,,0,0,0,,{\c&H003BF3C5}que{\c&H00FFFFFF} esto es
+Dialogue: 0,0:00:40.89,0:00:41.05,Sub,,0,0,0,,que {\c&H003BF3C5}esto{\c&H00FFFFFF} es
+Dialogue: 0,0:00:41.05,0:00:41.13,Sub,,0,0,0,,que esto {\c&H003BF3C5}es{\c&H00FFFFFF}
+Dialogue: 0,0:00:41.13,0:00:41.21,Sub,,0,0,0,,{\c&H003BF3C5}lo{\c&H00FFFFFF} importante
+Dialogue: 0,0:00:41.21,0:00:41.75,Sub,,0,0,0,,lo {\c&H003BF3C5}importante{\c&H00FFFFFF}
+Dialogue: 0,0:00:41.75,0:00:42.03,Sub,,0,0,0,,{\c&H003BF3C5}para{\c&H00FFFFFF} que podamos
+Dialogue: 0,0:00:42.03,0:00:42.29,Sub,,0,0,0,,para {\c&H003BF3C5}que{\c&H00FFFFFF} podamos
+Dialogue: 0,0:00:42.29,0:00:43.09,Sub,,0,0,0,,para que {\c&H003BF3C5}podamos{\c&H00FFFFFF}
+Dialogue: 0,0:00:43.09,0:00:43.63,Sub,,0,0,0,,{\c&H003BF3C5}desplegar{\c&H00FFFFFF}
+Dialogue: 0,0:00:43.63,0:00:43.91,Sub,,0,0,0,,{\c&H003BF3C5}nuestra{\c&H00FFFFFF} página
+Dialogue: 0,0:00:43.91,0:00:44.19,Sub,,0,0,0,,nuestra {\c&H003BF3C5}página{\c&H00FFFFFF}
+Dialogue: 0,0:00:44.19,0:00:44.43,Sub,,0,0,0,,{\c&H003BF3C5}web{\c&H00FFFFFF} y nuestro
+Dialogue: 0,0:00:44.43,0:00:44.55,Sub,,0,0,0,,web {\c&H003BF3C5}y{\c&H00FFFFFF} nuestro
+Dialogue: 0,0:00:44.55,0:00:44.81,Sub,,0,0,0,,web y {\c&H003BF3C5}nuestro{\c&H00FFFFFF}
+Dialogue: 0,0:00:44.81,0:00:45.07,Sub,,0,0,0,,{\c&H003BF3C5}panel{\c&H00FFFFFF} de
+Dialogue: 0,0:00:45.07,0:00:45.27,Sub,,0,0,0,,panel {\c&H003BF3C5}de{\c&H00FFFFFF}
+Dialogue: 0,0:00:45.27,0:00:46.07,Sub,,0,0,0,,{\c&H003BF3C5}reservas{\c&H00FFFFFF}
+Dialogue: 0,0:00:46.07,0:00:46.79,Sub,,0,0,0,,{\c&H003BF3C5}totalmente{\c&H00FFFFFF}
+Dialogue: 0,0:00:46.79,0:00:47.43,Sub,,0,0,0,,{\c&H003BF3C5}gratis{\c&H00FFFFFF} sin pagar
+Dialogue: 0,0:00:47.43,0:00:47.61,Sub,,0,0,0,,gratis {\c&H003BF3C5}sin{\c&H00FFFFFF} pagar
+Dialogue: 0,0:00:47.61,0:00:47.93,Sub,,0,0,0,,gratis sin {\c&H003BF3C5}pagar{\c&H00FFFFFF}
+Dialogue: 0,0:00:47.93,0:00:48.65,Sub,,0,0,0,,{\c&H003BF3C5}nada{\c&H00FFFFFF}
+Dialogue: 0,0:00:48.65,0:00:48.83,Sub,,0,0,0,,{\c&H003BF3C5}Después{\c&H00FFFFFF} de eso
+Dialogue: 0,0:00:48.83,0:00:48.97,Sub,,0,0,0,,Después {\c&H003BF3C5}de{\c&H00FFFFFF} eso
+Dialogue: 0,0:00:48.97,0:00:49.15,Sub,,0,0,0,,Después de {\c&H003BF3C5}eso{\c&H00FFFFFF}
+Dialogue: 0,0:00:49.15,0:00:49.39,Sub,,0,0,0,,{\c&H003BF3C5}vienen{\c&H00FFFFFF} a Claude
+Dialogue: 0,0:00:49.39,0:00:49.59,Sub,,0,0,0,,vienen {\c&H003BF3C5}a{\c&H00FFFFFF} Claude
+Dialogue: 0,0:00:49.59,0:00:50.05,Sub,,0,0,0,,vienen a {\c&H003BF3C5}Claude{\c&H00FFFFFF}
+Dialogue: 0,0:00:50.05,0:00:50.11,Sub,,0,0,0,,{\c&H003BF3C5}se{\c&H00FFFFFF} van a
+Dialogue: 0,0:00:50.11,0:00:50.27,Sub,,0,0,0,,se {\c&H003BF3C5}van{\c&H00FFFFFF} a
+Dialogue: 0,0:00:50.27,0:00:50.37,Sub,,0,0,0,,se van {\c&H003BF3C5}a{\c&H00FFFFFF}
+Dialogue: 0,0:00:50.37,0:00:50.67,Sub,,0,0,0,,{\c&H003BF3C5}plugins{\c&H00FFFFFF} y
+Dialogue: 0,0:00:50.67,0:00:51.29,Sub,,0,0,0,,plugins {\c&H003BF3C5}y{\c&H00FFFFFF}
+Dialogue: 0,0:00:51.29,0:00:52.75,Sub,,0,0,0,,{\c&H003BF3C5}conectan{\c&H00FFFFFF} Vercel
+Dialogue: 0,0:00:52.75,0:00:53.29,Sub,,0,0,0,,conectan {\c&H003BF3C5}Vercel{\c&H00FFFFFF}
+Dialogue: 0,0:00:53.29,0:00:53.65,Sub,,0,0,0,,{\c&H003BF3C5}con{\c&H00FFFFFF} Claude
+Dialogue: 0,0:00:53.65,0:00:54.69,Sub,,0,0,0,,con {\c&H003BF3C5}Claude{\c&H00FFFFFF}
+Dialogue: 0,0:00:54.91,0:00:55.05,Sub,,0,0,0,,{\c&H003BF3C5}Lo{\c&H00FFFFFF} tienen
+Dialogue: 0,0:00:55.05,0:00:55.27,Sub,,0,0,0,,Lo {\c&H003BF3C5}tienen{\c&H00FFFFFF}
+Dialogue: 0,0:00:55.27,0:00:56.03,Sub,,0,0,0,,{\c&H003BF3C5}conectado{\c&H00FFFFFF}
+Dialogue: 0,0:00:56.03,0:00:56.09,Sub,,0,0,0,,{\c&H003BF3C5}le{\c&H00FFFFFF} dicen que
+Dialogue: 0,0:00:56.09,0:00:56.39,Sub,,0,0,0,,le {\c&H003BF3C5}dicen{\c&H00FFFFFF} que
+Dialogue: 0,0:00:56.39,0:00:56.63,Sub,,0,0,0,,le dicen {\c&H003BF3C5}que{\c&H00FFFFFF}
+Dialogue: 0,0:00:56.63,0:00:57.31,Sub,,0,0,0,,{\c&H003BF3C5}despliegue{\c&H00FFFFFF} todo
+Dialogue: 0,0:00:57.31,0:00:57.49,Sub,,0,0,0,,despliegue {\c&H003BF3C5}todo{\c&H00FFFFFF}
+Dialogue: 0,0:00:57.49,0:00:57.65,Sub,,0,0,0,,{\c&H003BF3C5}lo{\c&H00FFFFFF} que creó
+Dialogue: 0,0:00:57.65,0:00:57.77,Sub,,0,0,0,,lo {\c&H003BF3C5}que{\c&H00FFFFFF} creó
+Dialogue: 0,0:00:57.77,0:00:58.17,Sub,,0,0,0,,lo que {\c&H003BF3C5}creó{\c&H00FFFFFF}
+Dialogue: 0,0:00:58.17,0:00:58.59,Sub,,0,0,0,,{\c&H003BF3C5}en{\c&H00FFFFFF} Vercel
+Dialogue: 0,0:00:58.59,0:00:59.29,Sub,,0,0,0,,en {\c&H003BF3C5}Vercel{\c&H00FFFFFF}
+Dialogue: 0,0:00:59.29,0:00:59.69,Sub,,0,0,0,,{\c&H003BF3C5}solamente{\c&H00FFFFFF} eso
+Dialogue: 0,0:00:59.69,0:01:00.26,Sub,,0,0,0,,solamente {\c&H003BF3C5}eso{\c&H00FFFFFF}
+Dialogue: 0,0:01:00.26,0:01:00.44,Sub,,0,0,0,,{\c&H003BF3C5}Como{\c&H00FFFFFF} pueden ver
+Dialogue: 0,0:01:00.44,0:01:00.66,Sub,,0,0,0,,Como {\c&H003BF3C5}pueden{\c&H00FFFFFF} ver
+Dialogue: 0,0:01:00.66,0:01:00.90,Sub,,0,0,0,,Como pueden {\c&H003BF3C5}ver{\c&H00FFFFFF}
+Dialogue: 0,0:01:00.90,0:01:01.10,Sub,,0,0,0,,{\c&H003BF3C5}ya{\c&H00FFFFFF} está
+Dialogue: 0,0:01:01.10,0:01:01.38,Sub,,0,0,0,,ya {\c&H003BF3C5}está{\c&H00FFFFFF}
+Dialogue: 0,0:01:01.38,0:01:02.02,Sub,,0,0,0,,{\c&H003BF3C5}desplegada{\c&H00FFFFFF} la
+Dialogue: 0,0:01:02.02,0:01:02.26,Sub,,0,0,0,,desplegada {\c&H003BF3C5}la{\c&H00FFFFFF}
+Dialogue: 0,0:01:02.26,0:01:02.74,Sub,,0,0,0,,{\c&H003BF3C5}clínica{\c&H00FFFFFF} dental
+Dialogue: 0,0:01:02.74,0:01:03.10,Sub,,0,0,0,,clínica {\c&H003BF3C5}dental{\c&H00FFFFFF}
+Dialogue: 0,0:01:03.10,0:01:03.46,Sub,,0,0,0,,{\c&H003BF3C5}que{\c&H00FFFFFF} creamos
+Dialogue: 0,0:01:03.46,0:01:03.84,Sub,,0,0,0,,que {\c&H003BF3C5}creamos{\c&H00FFFFFF}
+Dialogue: 0,0:01:03.84,0:01:04.46,Sub,,0,0,0,,{\c&H003BF3C5}ficticia{\c&H00FFFFFF} y como
+Dialogue: 0,0:01:04.46,0:01:04.60,Sub,,0,0,0,,ficticia {\c&H003BF3C5}y{\c&H00FFFFFF} como
+Dialogue: 0,0:01:04.60,0:01:04.70,Sub,,0,0,0,,ficticia y {\c&H003BF3C5}como{\c&H00FFFFFF}
+Dialogue: 0,0:01:04.70,0:01:04.96,Sub,,0,0,0,,{\c&H003BF3C5}pueden{\c&H00FFFFFF} ver dice
+Dialogue: 0,0:01:04.96,0:01:05.06,Sub,,0,0,0,,pueden {\c&H003BF3C5}ver{\c&H00FFFFFF} dice
+Dialogue: 0,0:01:05.06,0:01:05.32,Sub,,0,0,0,,pueden ver {\c&H003BF3C5}dice{\c&H00FFFFFF}
+Dialogue: 0,0:01:05.32,0:01:05.94,Sub,,0,0,0,,{\c&H003BF3C5}vercel.app{\c&H00FFFFFF} que
+Dialogue: 0,0:01:05.94,0:01:06.60,Sub,,0,0,0,,vercel.app {\c&H003BF3C5}que{\c&H00FFFFFF}
+Dialogue: 0,0:01:06.60,0:01:06.72,Sub,,0,0,0,,{\c&H003BF3C5}es{\c&H00FFFFFF} donde nos
+Dialogue: 0,0:01:06.72,0:01:06.92,Sub,,0,0,0,,es {\c&H003BF3C5}donde{\c&H00FFFFFF} nos
+Dialogue: 0,0:01:06.92,0:01:07.34,Sub,,0,0,0,,es donde {\c&H003BF3C5}nos{\c&H00FFFFFF}
+Dialogue: 0,0:01:07.34,0:01:07.46,Sub,,0,0,0,,{\c&H003BF3C5}da{\c&H00FFFFFF} el link
+Dialogue: 0,0:01:07.46,0:01:07.58,Sub,,0,0,0,,da {\c&H003BF3C5}el{\c&H00FFFFFF} link
+Dialogue: 0,0:01:07.58,0:01:08.04,Sub,,0,0,0,,da el {\c&H003BF3C5}link{\c&H00FFFFFF}
+Dialogue: 0,0:01:08.04,0:01:08.10,Sub,,0,0,0,,{\c&H003BF3C5}pero{\c&H00FFFFFF} es gratis
+Dialogue: 0,0:01:08.10,0:01:08.26,Sub,,0,0,0,,pero {\c&H003BF3C5}es{\c&H00FFFFFF} gratis
+Dialogue: 0,0:01:08.26,0:01:08.58,Sub,,0,0,0,,pero es {\c&H003BF3C5}gratis{\c&H00FFFFFF}
+Dialogue: 0,0:01:08.58,0:01:08.74,Sub,,0,0,0,,{\c&H003BF3C5}y{\c&H00FFFFFF} pueden crearse
+Dialogue: 0,0:01:08.74,0:01:09.56,Sub,,0,0,0,,y {\c&H003BF3C5}pueden{\c&H00FFFFFF} crearse
+Dialogue: 0,0:01:09.56,0:01:09.80,Sub,,0,0,0,,y pueden {\c&H003BF3C5}crearse{\c&H00FFFFFF}
+Dialogue: 0,0:01:09.80,0:01:09.94,Sub,,0,0,0,,{\c&H003BF3C5}una{\c&H00FFFFFF} página web
+Dialogue: 0,0:01:09.94,0:01:10.22,Sub,,0,0,0,,una {\c&H003BF3C5}página{\c&H00FFFFFF} web
+Dialogue: 0,0:01:10.22,0:01:10.50,Sub,,0,0,0,,una página {\c&H003BF3C5}web{\c&H00FFFFFF}
+Dialogue: 0,0:01:10.50,0:01:11.04,Sub,,0,0,0,,{\c&H003BF3C5}que{\c&H00FFFFFF} pueden
+Dialogue: 0,0:01:11.04,0:01:11.26,Sub,,0,0,0,,que {\c&H003BF3C5}pueden{\c&H00FFFFFF}
+Dialogue: 0,0:01:11.26,0:01:11.68,Sub,,0,0,0,,{\c&H003BF3C5}compartir{\c&H00FFFFFF} en sus
+Dialogue: 0,0:01:11.68,0:01:11.84,Sub,,0,0,0,,compartir {\c&H003BF3C5}en{\c&H00FFFFFF} sus
+Dialogue: 0,0:01:11.84,0:01:11.94,Sub,,0,0,0,,compartir en {\c&H003BF3C5}sus{\c&H00FFFFFF}
+Dialogue: 0,0:01:11.94,0:01:12.12,Sub,,0,0,0,,{\c&H003BF3C5}redes{\c&H00FFFFFF} sociales
+Dialogue: 0,0:01:12.12,0:01:12.58,Sub,,0,0,0,,redes {\c&H003BF3C5}sociales{\c&H00FFFFFF}
+Dialogue: 0,0:01:12.58,0:01:14.10,Sub,,0,0,0,,{\c&H003BF3C5}totalmente{\c&H00FFFFFF}
+Dialogue: 0,0:01:14.10,0:01:15.10,Sub,,0,0,0,,{\c&H003BF3C5}gratis{\c&H00FFFFFF}
+Dialogue: 0,0:01:15.10,0:01:15.36,Sub,,0,0,0,,{\c&H003BF3C5}Aquí{\c&H00FFFFFF} está el
+Dialogue: 0,0:01:15.36,0:01:15.42,Sub,,0,0,0,,Aquí {\c&H003BF3C5}está{\c&H00FFFFFF} el
+Dialogue: 0,0:01:15.42,0:01:15.50,Sub,,0,0,0,,Aquí está {\c&H003BF3C5}el{\c&H00FFFFFF}
+Dialogue: 0,0:01:15.50,0:01:15.74,Sub,,0,0,0,,{\c&H003BF3C5}panel{\c&H00FFFFFF} que
+Dialogue: 0,0:01:15.74,0:01:16.26,Sub,,0,0,0,,panel {\c&H003BF3C5}que{\c&H00FFFFFF}
+Dialogue: 0,0:01:16.26,0:01:16.84,Sub,,0,0,0,,{\c&H003BF3C5}creamos{\c&H00FFFFFF} de
+Dialogue: 0,0:01:16.84,0:01:17.08,Sub,,0,0,0,,creamos {\c&H003BF3C5}de{\c&H00FFFFFF}
+Dialogue: 0,0:01:17.08,0:01:18.92,Sub,,0,0,0,,{\c&H003BF3C5}reservas{\c&H00FFFFFF} para
+Dialogue: 0,0:01:18.92,0:01:19.32,Sub,,0,0,0,,reservas {\c&H003BF3C5}para{\c&H00FFFFFF}
+Dialogue: 0,0:01:19.32,0:01:20.16,Sub,,0,0,0,,{\c&H003BF3C5}ver{\c&H00FFFFFF} la página
+Dialogue: 0,0:01:20.16,0:01:20.32,Sub,,0,0,0,,ver {\c&H003BF3C5}la{\c&H00FFFFFF} página
+Dialogue: 0,0:01:20.32,0:01:20.60,Sub,,0,0,0,,ver la {\c&H003BF3C5}página{\c&H00FFFFFF}
+Dialogue: 0,0:01:20.60,0:01:20.86,Sub,,0,0,0,,{\c&H003BF3C5}web{\c&H00FFFFFF} obviamente y
+Dialogue: 0,0:01:20.86,0:01:21.16,Sub,,0,0,0,,web {\c&H003BF3C5}obviamente{\c&H00FFFFFF} y
+Dialogue: 0,0:01:21.16,0:01:21.46,Sub,,0,0,0,,web obviamente {\c&H003BF3C5}y{\c&H00FFFFFF}
+Dialogue: 0,0:01:21.46,0:01:21.56,Sub,,0,0,0,,{\c&H003BF3C5}ver{\c&H00FFFFFF} el negocio
+Dialogue: 0,0:01:21.56,0:01:21.68,Sub,,0,0,0,,ver {\c&H003BF3C5}el{\c&H00FFFFFF} negocio
+Dialogue: 0,0:01:21.68,0:01:22.08,Sub,,0,0,0,,ver el {\c&H003BF3C5}negocio{\c&H00FFFFFF}
+Dialogue: 0,0:01:22.08,0:01:22.20,Sub,,0,0,0,,{\c&H003BF3C5}y{\c&H00FFFFFF} aquí como
+Dialogue: 0,0:01:22.20,0:01:22.32,Sub,,0,0,0,,y {\c&H003BF3C5}aquí{\c&H00FFFFFF} como
+Dialogue: 0,0:01:22.32,0:01:22.52,Sub,,0,0,0,,y aquí {\c&H003BF3C5}como{\c&H00FFFFFF}
+Dialogue: 0,0:01:22.52,0:01:22.72,Sub,,0,0,0,,{\c&H003BF3C5}pueden{\c&H00FFFFFF} ver estos
+Dialogue: 0,0:01:22.72,0:01:22.88,Sub,,0,0,0,,pueden {\c&H003BF3C5}ver{\c&H00FFFFFF} estos
+Dialogue: 0,0:01:22.88,0:01:23.14,Sub,,0,0,0,,pueden ver {\c&H003BF3C5}estos{\c&H00FFFFFF}
+Dialogue: 0,0:01:23.14,0:01:23.40,Sub,,0,0,0,,{\c&H003BF3C5}son{\c&H00FFFFFF} números
+Dialogue: 0,0:01:23.40,0:01:23.70,Sub,,0,0,0,,son {\c&H003BF3C5}números{\c&H00FFFFFF}
+Dialogue: 0,0:01:23.70,0:01:24.26,Sub,,0,0,0,,{\c&H003BF3C5}ficticios{\c&H00FFFFFF}
+Dialogue: 0,0:01:24.26,0:01:25.24,Sub,,0,0,0,,{\c&H003BF3C5}obviamente{\c&H00FFFFFF}
+Dialogue: 0,0:01:25.68,0:01:25.74,Sub,,0,0,0,,{\c&H003BF3C5}pero{\c&H00FFFFFF} como pueden
+Dialogue: 0,0:01:25.74,0:01:25.90,Sub,,0,0,0,,pero {\c&H003BF3C5}como{\c&H00FFFFFF} pueden
+Dialogue: 0,0:01:25.90,0:01:26.16,Sub,,0,0,0,,pero como {\c&H003BF3C5}pueden{\c&H00FFFFFF}
+Dialogue: 0,0:01:26.16,0:01:26.38,Sub,,0,0,0,,{\c&H003BF3C5}ver{\c&H00FFFFFF} este es
+Dialogue: 0,0:01:26.38,0:01:26.58,Sub,,0,0,0,,ver {\c&H003BF3C5}este{\c&H00FFFFFF} es
+Dialogue: 0,0:01:26.58,0:01:26.68,Sub,,0,0,0,,ver este {\c&H003BF3C5}es{\c&H00FFFFFF}
+Dialogue: 0,0:01:26.68,0:01:26.70,Sub,,0,0,0,,{\c&H003BF3C5}el{\c&H00FFFFFF} panel que
+Dialogue: 0,0:01:26.70,0:01:26.88,Sub,,0,0,0,,el {\c&H003BF3C5}panel{\c&H00FFFFFF} que
+Dialogue: 0,0:01:26.88,0:01:27.06,Sub,,0,0,0,,el panel {\c&H003BF3C5}que{\c&H00FFFFFF}
+Dialogue: 0,0:01:27.06,0:01:27.44,Sub,,0,0,0,,{\c&H003BF3C5}creamos{\c&H00FFFFFF} muy
+Dialogue: 0,0:01:27.44,0:01:27.70,Sub,,0,0,0,,creamos {\c&H003BF3C5}muy{\c&H00FFFFFF}
+Dialogue: 0,0:01:27.70,0:01:28.04,Sub,,0,0,0,,{\c&H003BF3C5}rápido{\c&H00FFFFFF} con
+Dialogue: 0,0:01:28.04,0:01:28.30,Sub,,0,0,0,,rápido {\c&H003BF3C5}con{\c&H00FFFFFF}
+Dialogue: 0,0:01:28.30,0:01:29.12,Sub,,0,0,0,,{\c&H003BF3C5}Claude{\c&H00FFFFFF}
+Dialogue: 0,0:01:29.24,0:01:29.72,Sub,,0,0,0,,{\c&H003BF3C5}Aquí{\c&H00FFFFFF} como pueden
+Dialogue: 0,0:01:29.72,0:01:29.82,Sub,,0,0,0,,Aquí {\c&H003BF3C5}como{\c&H00FFFFFF} pueden
+Dialogue: 0,0:01:29.82,0:01:30.06,Sub,,0,0,0,,Aquí como {\c&H003BF3C5}pueden{\c&H00FFFFFF}
+Dialogue: 0,0:01:30.06,0:01:30.24,Sub,,0,0,0,,{\c&H003BF3C5}ver{\c&H00FFFFFF} la agenda
+Dialogue: 0,0:01:30.24,0:01:30.38,Sub,,0,0,0,,ver {\c&H003BF3C5}la{\c&H00FFFFFF} agenda
+Dialogue: 0,0:01:30.38,0:01:30.92,Sub,,0,0,0,,ver la {\c&H003BF3C5}agenda{\c&H00FFFFFF}
+Dialogue: 0,0:01:30.92,0:01:30.96,Sub,,0,0,0,,{\c&H003BF3C5}aquí{\c&H00FFFFFF} tenemos la
+Dialogue: 0,0:01:30.96,0:01:31.20,Sub,,0,0,0,,aquí {\c&H003BF3C5}tenemos{\c&H00FFFFFF} la
+Dialogue: 0,0:01:31.20,0:01:31.36,Sub,,0,0,0,,aquí tenemos {\c&H003BF3C5}la{\c&H00FFFFFF}
+Dialogue: 0,0:01:31.36,0:01:31.72,Sub,,0,0,0,,{\c&H003BF3C5}agenda{\c&H00FFFFFF} llena
+Dialogue: 0,0:01:31.72,0:01:32.46,Sub,,0,0,0,,agenda {\c&H003BF3C5}llena{\c&H00FFFFFF}
+Dialogue: 0,0:01:32.46,0:01:32.82,Sub,,0,0,0,,{\c&H003BF3C5}pero{\c&H00FFFFFF} son datos
+Dialogue: 0,0:01:32.82,0:01:32.98,Sub,,0,0,0,,pero {\c&H003BF3C5}son{\c&H00FFFFFF} datos
+Dialogue: 0,0:01:32.98,0:01:33.18,Sub,,0,0,0,,pero son {\c&H003BF3C5}datos{\c&H00FFFFFF}
+Dialogue: 0,0:01:33.18,0:01:33.64,Sub,,0,0,0,,{\c&H003BF3C5}ficticios{\c&H00FFFFFF}
+Dialogue: 0,0:01:33.64,0:01:34.10,Sub,,0,0,0,,{\c&H003BF3C5}obviamente{\c&H00FFFFFF} y
+Dialogue: 0,0:01:34.10,0:01:35.08,Sub,,0,0,0,,obviamente {\c&H003BF3C5}y{\c&H00FFFFFF}
+Dialogue: 0,0:01:35.08,0:01:35.56,Sub,,0,0,0,,{\c&H003BF3C5}vamos{\c&H00FFFFFF} a probar
+Dialogue: 0,0:01:35.56,0:01:35.82,Sub,,0,0,0,,vamos {\c&H003BF3C5}a{\c&H00FFFFFF} probar
+Dialogue: 0,0:01:35.82,0:01:36.24,Sub,,0,0,0,,vamos a {\c&H003BF3C5}probar{\c&H00FFFFFF}
+Dialogue: 0,0:01:36.24,0:01:36.34,Sub,,0,0,0,,{\c&H003BF3C5}a{\c&H00FFFFFF} hacer una
+Dialogue: 0,0:01:36.34,0:01:36.54,Sub,,0,0,0,,a {\c&H003BF3C5}hacer{\c&H00FFFFFF} una
+Dialogue: 0,0:01:36.54,0:01:36.72,Sub,,0,0,0,,a hacer {\c&H003BF3C5}una{\c&H00FFFFFF}
+Dialogue: 0,0:01:36.72,0:01:37.18,Sub,,0,0,0,,{\c&H003BF3C5}reserva{\c&H00FFFFFF} para que
+Dialogue: 0,0:01:37.18,0:01:37.36,Sub,,0,0,0,,reserva {\c&H003BF3C5}para{\c&H00FFFFFF} que
+Dialogue: 0,0:01:37.36,0:01:37.50,Sub,,0,0,0,,reserva para {\c&H003BF3C5}que{\c&H00FFFFFF}
+Dialogue: 0,0:01:37.50,0:01:37.68,Sub,,0,0,0,,{\c&H003BF3C5}vean{\c&H00FFFFFF} que
+Dialogue: 0,0:01:37.68,0:01:37.80,Sub,,0,0,0,,vean {\c&H003BF3C5}que{\c&H00FFFFFF}
+Dialogue: 0,0:01:37.80,0:01:38.54,Sub,,0,0,0,,{\c&H003BF3C5}funciona{\c&H00FFFFFF}
+Dialogue: 0,0:01:38.54,0:01:38.62,Sub,,0,0,0,,{\c&H003BF3C5}Aquí{\c&H00FFFFFF} estamos en
+Dialogue: 0,0:01:38.62,0:01:38.84,Sub,,0,0,0,,Aquí {\c&H003BF3C5}estamos{\c&H00FFFFFF} en
+Dialogue: 0,0:01:38.84,0:01:39.00,Sub,,0,0,0,,Aquí estamos {\c&H003BF3C5}en{\c&H00FFFFFF}
+Dialogue: 0,0:01:39.00,0:01:39.28,Sub,,0,0,0,,la {\c&H003BF3C5}página{\c&H00FFFFFF} web
+Dialogue: 0,0:01:39.28,0:01:39.62,Sub,,0,0,0,,la página {\c&H003BF3C5}web{\c&H00FFFFFF}
+Dialogue: 0,0:01:39.62,0:01:39.94,Sub,,0,0,0,,{\c&H003BF3C5}y{\c&H00FFFFFF} nos vamos
+Dialogue: 0,0:01:39.94,0:01:40.06,Sub,,0,0,0,,y {\c&H003BF3C5}nos{\c&H00FFFFFF} vamos
+Dialogue: 0,0:01:40.06,0:01:40.28,Sub,,0,0,0,,y nos {\c&H003BF3C5}vamos{\c&H00FFFFFF}
+Dialogue: 0,0:01:40.28,0:01:40.44,Sub,,0,0,0,,{\c&H003BF3C5}a{\c&H00FFFFFF} la parte
+Dialogue: 0,0:01:40.44,0:01:40.54,Sub,,0,0,0,,a {\c&H003BF3C5}la{\c&H00FFFFFF} parte
+Dialogue: 0,0:01:40.54,0:01:40.82,Sub,,0,0,0,,a la {\c&H003BF3C5}parte{\c&H00FFFFFF}
+Dialogue: 0,0:01:40.82,0:01:41.02,Sub,,0,0,0,,{\c&H003BF3C5}de{\c&H00FFFFFF} reserva de
+Dialogue: 0,0:01:41.02,0:01:41.46,Sub,,0,0,0,,de {\c&H003BF3C5}reserva{\c&H00FFFFFF} de
+Dialogue: 0,0:01:41.46,0:01:41.52,Sub,,0,0,0,,de reserva {\c&H003BF3C5}de{\c&H00FFFFFF}
+Dialogue: 0,0:01:41.52,0:01:41.80,Sub,,0,0,0,,{\c&H003BF3C5}horas{\c&H00FFFFFF} y como
+Dialogue: 0,0:01:41.80,0:01:43.14,Sub,,0,0,0,,horas {\c&H003BF3C5}y{\c&H00FFFFFF} como
+Dialogue: 0,0:01:43.14,0:01:43.30,Sub,,0,0,0,,horas y {\c&H003BF3C5}como{\c&H00FFFFFF}
+Dialogue: 0,0:01:43.30,0:01:43.58,Sub,,0,0,0,,{\c&H003BF3C5}pueden{\c&H00FFFFFF} ver vamos
+Dialogue: 0,0:01:43.58,0:01:43.84,Sub,,0,0,0,,pueden {\c&H003BF3C5}ver{\c&H00FFFFFF} vamos
+Dialogue: 0,0:01:43.84,0:01:44.16,Sub,,0,0,0,,pueden ver {\c&H003BF3C5}vamos{\c&H00FFFFFF}
+Dialogue: 0,0:01:44.16,0:01:44.48,Sub,,0,0,0,,{\c&H003BF3C5}a{\c&H00FFFFFF} martes 9
+Dialogue: 0,0:01:44.48,0:01:45.20,Sub,,0,0,0,,a {\c&H003BF3C5}martes{\c&H00FFFFFF} 9
+Dialogue: 0,0:01:45.20,0:01:45.46,Sub,,0,0,0,,a martes {\c&H003BF3C5}9{\c&H00FFFFFF}
+Dialogue: 0,0:01:45.46,0:01:46.96,Sub,,0,0,0,,{\c&H003BF3C5}a{\c&H00FFFFFF} las 18
+Dialogue: 0,0:01:46.96,0:01:47.10,Sub,,0,0,0,,a {\c&H003BF3C5}las{\c&H00FFFFFF} 18
+Dialogue: 0,0:01:47.10,0:01:47.52,Sub,,0,0,0,,a las {\c&H003BF3C5}18{\c&H00FFFFFF}
+Dialogue: 0,0:01:47.52,0:01:48.06,Sub,,0,0,0,,{\c&H003BF3C5}horas{\c&H00FFFFFF}
+Dialogue: 0,0:01:48.06,0:01:49.64,Sub,,0,0,0,,{\c&H003BF3C5}voy{\c&H00FFFFFF} a rellenar
+Dialogue: 0,0:01:49.64,0:01:49.76,Sub,,0,0,0,,voy {\c&H003BF3C5}a{\c&H00FFFFFF} rellenar
+Dialogue: 0,0:01:49.76,0:01:50.06,Sub,,0,0,0,,voy a {\c&H003BF3C5}rellenar{\c&H00FFFFFF}
+Dialogue: 0,0:01:50.06,0:01:50.16,Sub,,0,0,0,,{\c&H003BF3C5}los{\c&H00FFFFFF} datos
+Dialogue: 0,0:01:50.16,0:01:50.60,Sub,,0,0,0,,los {\c&H003BF3C5}datos{\c&H00FFFFFF}
+Dialogue: 0,0:01:50.60,0:01:50.78,Sub,,0,0,0,,{\c&H003BF3C5}Y{\c&H00FFFFFF} reservé
+Dialogue: 0,0:01:50.78,0:01:51.60,Sub,,0,0,0,,Y {\c&H003BF3C5}reservé{\c&H00FFFFFF}
+Dialogue: 0,0:01:51.60,0:01:53.48,Sub,,0,0,0,,{\c&H003BF3C5}reservé{\c&H00FFFFFF} la hora
+Dialogue: 0,0:01:53.48,0:01:53.66,Sub,,0,0,0,,reservé {\c&H003BF3C5}la{\c&H00FFFFFF} hora
+Dialogue: 0,0:01:53.66,0:01:54.38,Sub,,0,0,0,,reservé la {\c&H003BF3C5}hora{\c&H00FFFFFF}
+Dialogue: 0,0:01:54.68,0:01:55.12,Sub,,0,0,0,,{\c&H003BF3C5}vamos{\c&H00FFFFFF} a
+Dialogue: 0,0:01:55.12,0:01:55.18,Sub,,0,0,0,,vamos {\c&H003BF3C5}a{\c&H00FFFFFF}
+Dialogue: 0,0:01:55.18,0:01:56.26,Sub,,0,0,0,,{\c&H003BF3C5}confirmar{\c&H00FFFFFF}
+Dialogue: 0,0:01:56.26,0:01:56.64,Sub,,0,0,0,,{\c&H003BF3C5}como{\c&H00FFFFFF} pueden ver
+Dialogue: 0,0:01:56.64,0:01:57.00,Sub,,0,0,0,,como {\c&H003BF3C5}pueden{\c&H00FFFFFF} ver
+Dialogue: 0,0:01:57.00,0:01:57.26,Sub,,0,0,0,,como pueden {\c&H003BF3C5}ver{\c&H00FFFFFF}
+Dialogue: 0,0:01:57.26,0:01:57.52,Sub,,0,0,0,,{\c&H003BF3C5}se{\c&H00FFFFFF} reservó la
+Dialogue: 0,0:01:57.52,0:01:59.08,Sub,,0,0,0,,se {\c&H003BF3C5}reservó{\c&H00FFFFFF} la
+Dialogue: 0,0:01:59.08,0:01:59.84,Sub,,0,0,0,,se reservó {\c&H003BF3C5}la{\c&H00FFFFFF}
+Dialogue: 0,0:01:59.84,0:02:00.20,Sub,,0,0,0,,{\c&H003BF3C5}hora{\c&H00FFFFFF} a mi
+Dialogue: 0,0:02:00.20,0:02:00.44,Sub,,0,0,0,,hora {\c&H003BF3C5}a{\c&H00FFFFFF} mi
+Dialogue: 0,0:02:00.44,0:02:00.60,Sub,,0,0,0,,hora a {\c&H003BF3C5}mi{\c&H00FFFFFF}
+Dialogue: 0,0:02:00.60,0:02:01.18,Sub,,0,0,0,,{\c&H003BF3C5}nombre{\c&H00FFFFFF}
+Dialogue: 0,0:02:01.18,0:02:01.24,Sub,,0,0,0,,{\c&H003BF3C5}Le{\c&H00FFFFFF} ponemos
+Dialogue: 0,0:02:01.24,0:02:01.48,Sub,,0,0,0,,Le {\c&H003BF3C5}ponemos{\c&H00FFFFFF}
+Dialogue: 0,0:02:01.48,0:02:02.02,Sub,,0,0,0,,{\c&H003BF3C5}listo{\c&H00FFFFFF}
+Dialogue: 0,0:02:02.02,0:02:02.26,Sub,,0,0,0,,{\c&H003BF3C5}Estamos{\c&H00FFFFFF} en el
+Dialogue: 0,0:02:02.26,0:02:02.54,Sub,,0,0,0,,Estamos {\c&H003BF3C5}en{\c&H00FFFFFF} el
+Dialogue: 0,0:02:02.54,0:02:02.68,Sub,,0,0,0,,Estamos en {\c&H003BF3C5}el{\c&H00FFFFFF}
+Dialogue: 0,0:02:02.68,0:02:03.20,Sub,,0,0,0,,{\c&H003BF3C5}panel{\c&H00FFFFFF}
+Dialogue: 0,0:02:03.20,0:02:03.46,Sub,,0,0,0,,{\c&H003BF3C5}en{\c&H00FFFFFF} la agenda
+Dialogue: 0,0:02:03.46,0:02:03.56,Sub,,0,0,0,,en {\c&H003BF3C5}la{\c&H00FFFFFF} agenda
+Dialogue: 0,0:02:03.56,0:02:03.90,Sub,,0,0,0,,en la {\c&H003BF3C5}agenda{\c&H00FFFFFF}
+Dialogue: 0,0:02:03.90,0:02:04.12,Sub,,0,0,0,,{\c&H003BF3C5}y{\c&H00FFFFFF} aquí vamos
+Dialogue: 0,0:02:04.12,0:02:04.28,Sub,,0,0,0,,y {\c&H003BF3C5}aquí{\c&H00FFFFFF} vamos
+Dialogue: 0,0:02:04.28,0:02:04.58,Sub,,0,0,0,,y aquí {\c&H003BF3C5}vamos{\c&H00FFFFFF}
+Dialogue: 0,0:02:04.58,0:02:05.88,Sub,,0,0,0,,{\c&H003BF3C5}para{\c&H00FFFFFF} la derecha
+Dialogue: 0,0:02:05.88,0:02:06.06,Sub,,0,0,0,,para {\c&H003BF3C5}la{\c&H00FFFFFF} derecha
+Dialogue: 0,0:02:06.06,0:02:06.54,Sub,,0,0,0,,para la {\c&H003BF3C5}derecha{\c&H00FFFFFF}
+Dialogue: 0,0:02:06.54,0:02:07.46,Sub,,0,0,0,,{\c&H003BF3C5}y{\c&H00FFFFFF} vamos al
+Dialogue: 0,0:02:07.46,0:02:07.66,Sub,,0,0,0,,y {\c&H003BF3C5}vamos{\c&H00FFFFFF} al
+Dialogue: 0,0:02:07.66,0:02:07.86,Sub,,0,0,0,,y vamos {\c&H003BF3C5}al{\c&H00FFFFFF}
+Dialogue: 0,0:02:07.86,0:02:08.50,Sub,,0,0,0,,{\c&H003BF3C5}martes{\c&H00FFFFFF}
+Dialogue: 0,0:02:08.50,0:02:09.10,Sub,,0,0,0,,{\c&H003BF3C5}miércoles{\c&H00FFFFFF}
+Dialogue: 0,0:02:09.10,0:02:09.20,Sub,,0,0,0,,{\c&H003BF3C5}no{\c&H00FFFFFF} sé si
+Dialogue: 0,0:02:09.20,0:02:09.34,Sub,,0,0,0,,no {\c&H003BF3C5}sé{\c&H00FFFFFF} si
+Dialogue: 0,0:02:09.34,0:02:09.48,Sub,,0,0,0,,no sé {\c&H003BF3C5}si{\c&H00FFFFFF}
+Dialogue: 0,0:02:09.48,0:02:09.64,Sub,,0,0,0,,{\c&H003BF3C5}era{\c&H00FFFFFF} el martes
+Dialogue: 0,0:02:09.64,0:02:09.80,Sub,,0,0,0,,era {\c&H003BF3C5}el{\c&H00FFFFFF} martes
+Dialogue: 0,0:02:09.80,0:02:10.04,Sub,,0,0,0,,era el {\c&H003BF3C5}martes{\c&H00FFFFFF}
+Dialogue: 0,0:02:10.04,0:02:10.12,Sub,,0,0,0,,{\c&H003BF3C5}o{\c&H00FFFFFF} miércoles 9
+Dialogue: 0,0:02:10.12,0:02:10.38,Sub,,0,0,0,,o {\c&H003BF3C5}miércoles{\c&H00FFFFFF} 9
+Dialogue: 0,0:02:10.38,0:02:11.12,Sub,,0,0,0,,o miércoles {\c&H003BF3C5}9{\c&H00FFFFFF}
+Dialogue: 0,0:02:11.18,0:02:11.60,Sub,,0,0,0,,{\c&H003BF3C5}Y{\c&H00FFFFFF} aquí estamos
+Dialogue: 0,0:02:11.60,0:02:12.02,Sub,,0,0,0,,Y {\c&H003BF3C5}aquí{\c&H00FFFFFF} estamos
+Dialogue: 0,0:02:12.02,0:02:12.46,Sub,,0,0,0,,Y aquí {\c&H003BF3C5}estamos{\c&H00FFFFFF}
+Dialogue: 0,0:02:12.46,0:02:13.44,Sub,,0,0,0,,{\c&H003BF3C5}nosotros{\c&H00FFFFFF}
+Dialogue: 0,0:02:13.44,0:02:13.80,Sub,,0,0,0,,{\c&H003BF3C5}yo{\c&H00FFFFFF}
+Dialogue: 0,0:02:13.80,0:02:14.30,Sub,,0,0,0,,{\c&H003BF3C5}que{\c&H00FFFFFF} reservé la
+Dialogue: 0,0:02:14.30,0:02:14.74,Sub,,0,0,0,,que {\c&H003BF3C5}reservé{\c&H00FFFFFF} la
+Dialogue: 0,0:02:14.74,0:02:14.86,Sub,,0,0,0,,que reservé {\c&H003BF3C5}la{\c&H00FFFFFF}
+Dialogue: 0,0:02:14.86,0:02:15.06,Sub,,0,0,0,,{\c&H003BF3C5}hora{\c&H00FFFFFF}
+Dialogue: 0,0:02:15.06,0:02:15.24,Sub,,0,0,0,,{\c&H003BF3C5}como{\c&H00FFFFFF} pueden ver
+Dialogue: 0,0:02:15.24,0:02:15.52,Sub,,0,0,0,,como {\c&H003BF3C5}pueden{\c&H00FFFFFF} ver
+Dialogue: 0,0:02:15.52,0:02:15.78,Sub,,0,0,0,,como pueden {\c&H003BF3C5}ver{\c&H00FFFFFF}
+Dialogue: 0,0:02:15.78,0:02:16.44,Sub,,0,0,0,,{\c&H003BF3C5}todos{\c&H00FFFFFF} los datos
+Dialogue: 0,0:02:16.44,0:02:16.68,Sub,,0,0,0,,todos {\c&H003BF3C5}los{\c&H00FFFFFF} datos
+Dialogue: 0,0:02:16.68,0:02:17.06,Sub,,0,0,0,,todos los {\c&H003BF3C5}datos{\c&H00FFFFFF}
+Dialogue: 0,0:02:17.06,0:02:17.82,Sub,,0,0,0,,{\c&H003BF3C5}míos{\c&H00FFFFFF} y ponemos
+Dialogue: 0,0:02:17.82,0:02:17.98,Sub,,0,0,0,,míos {\c&H003BF3C5}y{\c&H00FFFFFF} ponemos
+Dialogue: 0,0:02:17.98,0:02:18.34,Sub,,0,0,0,,míos y {\c&H003BF3C5}ponemos{\c&H00FFFFFF}
+Dialogue: 0,0:02:18.34,0:02:19.18,Sub,,0,0,0,,{\c&H003BF3C5}confirmar{\c&H00FFFFFF} o no
+Dialogue: 0,0:02:19.18,0:02:19.94,Sub,,0,0,0,,confirmar {\c&H003BF3C5}o{\c&H00FFFFFF} no
+Dialogue: 0,0:02:19.94,0:02:20.12,Sub,,0,0,0,,confirmar o {\c&H003BF3C5}no{\c&H00FFFFFF}
+Dialogue: 0,0:02:20.12,0:02:20.94,Sub,,0,0,0,,{\c&H003BF3C5}asistió{\c&H00FFFFFF}
+Dialogue: 0,0:02:20.94,0:02:21.44,Sub,,0,0,0,,{\c&H003BF3C5}atendido{\c&H00FFFFFF} y todo
+Dialogue: 0,0:02:21.44,0:02:21.52,Sub,,0,0,0,,atendido {\c&H003BF3C5}y{\c&H00FFFFFF} todo
+Dialogue: 0,0:02:21.52,0:02:21.66,Sub,,0,0,0,,atendido y {\c&H003BF3C5}todo{\c&H00FFFFFF}
+Dialogue: 0,0:02:21.66,0:02:22.00,Sub,,0,0,0,,{\c&H003BF3C5}eso{\c&H00FFFFFF}
+Dialogue: 0,0:02:22.00,0:02:22.18,Sub,,0,0,0,,Vamos {\c&H003BF3C5}a{\c&H00FFFFFF}
+Dialogue: 0,0:02:22.18,0:02:23.24,Sub,,0,0,0,,{\c&H003BF3C5}confirmar{\c&H00FFFFFF}
+Dialogue: 0,0:02:23.38,0:02:23.46,Sub,,0,0,0,,{\c&H003BF3C5}se{\c&H00FFFFFF} confirma la
+Dialogue: 0,0:02:23.46,0:02:23.90,Sub,,0,0,0,,se {\c&H003BF3C5}confirma{\c&H00FFFFFF} la
+Dialogue: 0,0:02:23.90,0:02:24.06,Sub,,0,0,0,,se confirma {\c&H003BF3C5}la{\c&H00FFFFFF}
+Dialogue: 0,0:02:24.06,0:02:24.24,Sub,,0,0,0,,{\c&H003BF3C5}hora{\c&H00FFFFFF} y queda
+Dialogue: 0,0:02:24.24,0:02:24.34,Sub,,0,0,0,,hora {\c&H003BF3C5}y{\c&H00FFFFFF} queda
+Dialogue: 0,0:02:24.34,0:02:24.52,Sub,,0,0,0,,hora y {\c&H003BF3C5}queda{\c&H00FFFFFF}
+Dialogue: 0,0:02:24.52,0:02:24.70,Sub,,0,0,0,,{\c&H003BF3C5}como{\c&H00FFFFFF} que vamos
+Dialogue: 0,0:02:24.70,0:02:24.84,Sub,,0,0,0,,como {\c&H003BF3C5}que{\c&H00FFFFFF} vamos
+Dialogue: 0,0:02:24.84,0:02:25.00,Sub,,0,0,0,,como que {\c&H003BF3C5}vamos{\c&H00FFFFFF}
+Dialogue: 0,0:02:25.00,0:02:25.18,Sub,,0,0,0,,{\c&H003BF3C5}a{\c&H00FFFFFF} ir
+Dialogue: 0,0:02:25.18,0:02:25.81,Sub,,0,0,0,,a {\c&H003BF3C5}ir{\c&H00FFFFFF}
+Dialogue: 0,0:02:25.81,0:02:26.03,Sub,,0,0,0,,{\c&H003BF3C5}Prompt{\c&H00FFFFFF} exacto
+Dialogue: 0,0:02:26.03,0:02:26.61,Sub,,0,0,0,,Prompt {\c&H003BF3C5}exacto{\c&H00FFFFFF}
+Dialogue: 0,0:02:26.61,0:02:26.75,Sub,,0,0,0,,{\c&H003BF3C5}con{\c&H00FFFFFF} el que
+Dialogue: 0,0:02:26.75,0:02:26.87,Sub,,0,0,0,,con {\c&H003BF3C5}el{\c&H00FFFFFF} que
+Dialogue: 0,0:02:26.87,0:02:26.97,Sub,,0,0,0,,con el {\c&H003BF3C5}que{\c&H00FFFFFF}
+Dialogue: 0,0:02:26.97,0:02:27.31,Sub,,0,0,0,,{\c&H003BF3C5}creé{\c&H00FFFFFF} esta página
+Dialogue: 0,0:02:27.31,0:02:27.59,Sub,,0,0,0,,creé {\c&H003BF3C5}esta{\c&H00FFFFFF} página
+Dialogue: 0,0:02:27.59,0:02:27.89,Sub,,0,0,0,,creé esta {\c&H003BF3C5}página{\c&H00FFFFFF}
+Dialogue: 0,0:02:27.89,0:02:28.13,Sub,,0,0,0,,{\c&H003BF3C5}web{\c&H00FFFFFF} con el
+Dialogue: 0,0:02:28.13,0:02:28.31,Sub,,0,0,0,,web {\c&H003BF3C5}con{\c&H00FFFFFF} el
+Dialogue: 0,0:02:28.31,0:02:28.43,Sub,,0,0,0,,web con {\c&H003BF3C5}el{\c&H00FFFFFF}
+Dialogue: 0,0:02:28.43,0:02:29.19,Sub,,0,0,0,,{\c&H003BF3C5}panel{\c&H00FFFFFF}
+Dialogue: 0,0:02:29.33,0:02:29.83,Sub,,0,0,0,,{\c&H003BF3C5}Comenten{\c&H00FFFFFF} PROMPT
+Dialogue: 0,0:02:29.83,0:02:30.17,Sub,,0,0,0,,Comenten {\c&H003BF3C5}PROMPT{\c&H00FFFFFF}
+Dialogue: 0,0:02:30.17,0:02:30.31,Sub,,0,0,0,,{\c&H003BF3C5}y{\c&H00FFFFFF} se los
+Dialogue: 0,0:02:30.31,0:02:30.43,Sub,,0,0,0,,y {\c&H003BF3C5}se{\c&H00FFFFFF} los
+Dialogue: 0,0:02:30.43,0:02:30.51,Sub,,0,0,0,,y se {\c&H003BF3C5}los{\c&H00FFFFFF}
+Dialogue: 0,0:02:30.51,0:02:30.81,Sub,,0,0,0,,{\c&H003BF3C5}mando{\c&H00FFFFFF} por
+Dialogue: 0,0:02:30.81,0:02:30.95,Sub,,0,0,0,,mando {\c&H003BF3C5}por{\c&H00FFFFFF}
+Dialogue: 0,0:02:30.95,0:02:31.71,Sub,,0,0,0,,{\c&H003BF3C5}privado{\c&H00FFFFFF}
+Dialogue: 1,0:00:00.00,0:00:09.68,Titulo,,0,0,0,,{\fad(120,200)\t(0,180,\fscx112\fscy112)\t(180,320,\fscx100\fscy100)}Web que agenda\Nsola + panel
+Dialogue: 1,0:00:09.68,0:00:37.13,Titulo,,0,0,0,,{\fad(120,200)\t(0,180,\fscx112\fscy112)\t(180,320,\fscx100\fscy100)}{\c&H003BF3C5}1.{\c&H00FFFFFF} Pídele tu web\Na la IA
+Dialogue: 1,0:00:37.13,0:00:48.53,Titulo,,0,0,0,,{\fad(120,200)\t(0,180,\fscx112\fscy112)\t(180,320,\fscx100\fscy100)}{\c&H003BF3C5}2.{\c&H00FFFFFF} Cuenta en\NVercel
+Dialogue: 1,0:00:48.53,0:01:00.26,Titulo,,0,0,0,,{\fad(120,200)\t(0,180,\fscx112\fscy112)\t(180,320,\fscx100\fscy100)}{\c&H003BF3C5}3.{\c&H00FFFFFF} Conéctala\Ncon Claude
+Dialogue: 1,0:01:00.26,0:01:14.96,Titulo,,0,0,0,,{\fad(120,200)\t(0,180,\fscx112\fscy112)\t(180,320,\fscx100\fscy100)}{\c&H003BF3C5}4.{\c&H00FFFFFF} Tu web\Npublicada
+Dialogue: 1,0:01:14.96,0:01:38.46,Titulo,,0,0,0,,{\fad(120,200)\t(0,180,\fscx112\fscy112)\t(180,320,\fscx100\fscy100)}Tu panel\Nde reservas
+Dialogue: 1,0:01:38.46,0:02:01.96,Titulo,,0,0,0,,{\fad(120,200)\t(0,180,\fscx112\fscy112)\t(180,320,\fscx100\fscy100)}Reservo\Ncomo cliente
+Dialogue: 1,0:02:01.96,0:02:25.81,Titulo,,0,0,0,,{\fad(120,200)\t(0,180,\fscx112\fscy112)\t(180,320,\fscx100\fscy100)}Aparece sola\Nen tu panel
+Dialogue: 1,0:02:25.81,0:02:31.71,Titulo,,0,0,0,,{\fad(120,200)\t(0,180,\fscx112\fscy112)\t(180,320,\fscx100\fscy100)}Comenta\NPROMPT
